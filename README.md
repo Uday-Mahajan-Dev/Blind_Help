@@ -26,3 +26,7 @@ MVRP/
 ├── requirements.txt   # System package dependencies
 ├── .gitignore         # Prevents heavy tracking of venv and model weights
 └── README.md          # Project documentation
+
+## Team
+
+Built as a robotics project by Uday Mahajan and one teammate.
